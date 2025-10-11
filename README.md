@@ -31,7 +31,7 @@ Trabajo con componentes reutilizables, hooks personalizados, renderizado estáti
 
 También tengo experiencia manejando versionado con Git y GitHub, integración con APIs REST, despliegues en Vercel, y diseño UI/UX.
 
-Me gusta aprender nuevas tecnologías, mejorar mi código y trabajar en proyectos que me reten.
+Me gustan los desafios donde pueda explotar mis habilidades adaptandome a nuevas tecnologias, 
 
 ☕ Amante del café, del código limpio y de ver cómo una idea se convierte en algo real. 
 
