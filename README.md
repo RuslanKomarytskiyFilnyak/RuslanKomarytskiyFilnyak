@@ -35,6 +35,8 @@ Me gustan los desafios donde pueda explotar mis habilidades adaptandome a nuevas
 
 ☕ Amante del café, del código limpio y de ver cómo una idea se convierte en algo real. 
 
+  <i>Contacto email: kruslan55569@gmail.com </i> 
+
 ---
 
 ## 🌟 Proyecto Destacado
@@ -136,7 +138,7 @@ Me gustan los desafios donde pueda explotar mis habilidades adaptandome a nuevas
 
   <i>"El código habla más fuerte que las palabras."</i> 💻
 </p>
-    <i>Contacto email: ivan.ameri.f@gmail.com </i> 
+  
 </p>
 
 
